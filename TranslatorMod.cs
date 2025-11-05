@@ -471,7 +471,7 @@ CUSTOM_FONT_PATH=
             }
         }
 
-        public override void OnUpdate()
+        public override void OnLateUpdate()
         {
             if (UnityEngine.Input.GetKeyDown(KeyCode.F8))
             {
